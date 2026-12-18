@@ -3,10 +3,94 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>RoomX </title>
+    
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
-    
+    <main class="container">
+        <header class="header">
+            <div class="brand">
+                <h1>RoomX</h1>
+                <p>Smart Room Monitering System</p>
+            </div>
+
+            <div class="connection" id="connection">
+                <span class="dot"></span>
+                <span id="connectionText">Connecting..</span>
+
+            </div>
+        </header>
+
+        <section class="welcome">
+            <h2>Room OverView</h2>
+            <p>Monitor your room enviroment</p>
+        </section>
+
+        <section class="sensor-grid">
+            <article class="sensor-card">
+                <div class="card-header">
+                    <span>Temperature</span>
+                    <span class="sensor-icon">C</span>
+                </div>
+
+                <div class="sensor-value">
+                    <span id="temperature">--</span>
+                    <small>C</small>
+                </div>
+
+                <p class="sensor-description">
+                    Current room temperature
+                </p>
+            </article>
+
+            <article class="sensor-card">
+                <div class="card-header">
+                    <span> Humidity</span>
+                    <span class="sensor-icon">%</span>
+                </div>
+                
+                <div class="sensor-value">
+                    <span id="humidity">--</span>
+                    <small>%</small>
+                </div>
+
+                <p class="sensor-description">
+                    Current relative humidity
+                </p>
+            </article>
+
+        </section>
+
+        <section class="device-section">
+
+            <h3>Device Information</h3>
+
+            <div class="device-card">
+
+                <div class="device-row">
+                    <span>Device</span>
+                    <strong>ESP32</strong>
+                </div>
+
+                <div class="device-row">
+                    <span>Sensor</span>
+                    <strong>DHT11</strong>
+                </div>
+
+                <div class="device-row">
+                    <span>Last Updated</span>
+                    <strong id="lastUpdated">Waiting...</strong>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+    <footer>
+        <p>RoomX </p>
+        <p>Personal room </p>
+    </footer>
+
 </body>
 </html>
